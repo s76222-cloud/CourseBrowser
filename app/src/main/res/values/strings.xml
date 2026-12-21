@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CourseBrowser</string>
+    <!-- XML ToDo 1: add three strings:
+    select_course = Select a course
+    clear = Clear
+    credit_hours = %d credit hours -->
+    <string name="select_course">Select a course</string>
+    <string name="clear">Clear</string>
+    <string name="credit_hours">%d credit hours</string>
+</resources>

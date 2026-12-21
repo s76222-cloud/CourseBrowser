@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--XML ToDo 2: the only element is a RecyclerView with the id recyclerCourses. Its width and height are both match_parent. There is no ConstraintLayout or FrameLayout around it. -->
+<androidx.recyclerview.widget.RecyclerView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/recyclerCourses"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>

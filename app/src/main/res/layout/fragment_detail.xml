@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- XML ToDo 3: the root LinearLayout is vertical, match_parent in width and height, with padding 16dp.-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!--XML ToDo 4a: TextView with the id textDetail, match_parent width, wrap_content height, text @string/select_course, text size 18sp.-->
+    <TextView
+        android:id="@+id/textDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_course"
+        android:textSize="18sp"/>
+
+    <!--XML ToDo 4b: Button with the id btnClear, wrap_content width and height, top margin 16dp, text @string/clear. -->
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/clear"/>
+
+</LinearLayout>
